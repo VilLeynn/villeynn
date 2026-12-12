@@ -27,7 +27,7 @@
  </tr>
 </table>
 
-ᴍᴀᴛᴄʜɪɴɢ & ᴄᴏɴᴊᴏɪɴᴇᴅ ᴡ/ @ᴇɪᴇᴠᴇɴᴛʜ @ʀ4ɴ-ʀᴇɪɪ
+ᴍᴀᴛᴄʜɪɴɢ ᴡ/ @ʀ4ɴ-ʀᴇɪɪ
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/da841efc-bed0-45f8-8412-8dfc0a66a137">
