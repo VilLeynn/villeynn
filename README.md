@@ -1,11 +1,6 @@
 
 <div align="center">
 
-<sub>↓↓↓ color my tree ↓↓↓</sub>
-<h1> 
- 
- [>> 🎄 <<](https://colormytree.me/2026/01JE0M1Q556P9F2ASFGQKKE455) 
- </h1>
 
  
 <table>
