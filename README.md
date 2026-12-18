@@ -22,7 +22,10 @@
  </tr>
 </table>
 
-ᴍᴀᴛᴄʜɪɴɢ ᴡ/ @ʀ4ɴ-ʀᴇɪɪ
+&ensp;
+
+Hey girl, are u vape? cause i'll never use you 
+<sub><sup>KYAAAAAAAAAAAAAAA</sub></sup>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/da841efc-bed0-45f8-8412-8dfc0a66a137">
